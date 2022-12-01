@@ -3,8 +3,8 @@
 
 
 ## Equipamentos usados:
-* Notebook CCE Ultra Thin U25 - Placa de Rede 100 Mpbs
-* Notebook IdeaPad Gaming 3 - Placa de Rede maior que 1000 Mpbs
+* Notebook CCE Ultra Thin U25 - Placa de Rede 100 Mpbs (Cliente)
+* Notebook IdeaPad Gaming 3 - Placa de Rede maior que 1000 Mpbs (Servidor)
 * Cabo de Rede Tipo 5
 
 ## Sistema Operacional
