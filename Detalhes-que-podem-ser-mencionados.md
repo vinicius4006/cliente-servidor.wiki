@@ -1,1 +1,0 @@
-Detalhes que podem ser mencionados
