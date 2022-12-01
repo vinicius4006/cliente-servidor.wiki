@@ -3,7 +3,7 @@
 
 Instituto Federal de Ciência e Tecnologia do Maranhão - **IFMA**
 
-Professor: _UGF1bG8gSGVucmlxdWUgQmFyYm9zYQ==_ - Sistemas Operacionais
+Professor: _UGF1bG8gSGVucmlxdWUgQmFyYm9zYQ==_ Sistemas Operacionais
 Estudantes: _UGVkcm8gRmVybmFuZGVzIEJhaHVyeSBlIFZpbmljaXVzIFNpbHZhIFJvZHJpZ3VlcyBGcmFuw6dh_
 
 ## Equipamentos usados:
