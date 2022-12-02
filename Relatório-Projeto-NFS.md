@@ -3,8 +3,8 @@
 
 Instituto Federal de Ciência e Tecnologia do Maranhão - **IFMA**
 
-Professor: _UGF1bG8gSGVucmlxdWUgQmFyYm9zYQ==_ <br />
-Estudantes: _UGVkcm8gRmVybmFuZGVzIEJhaHVyeSBlIFZpbmljaXVzIFNpbHZhIFJvZHJpZ3VlcyBGcmFuw6dh_
+Professor: [Paulo Henrique Barbosa](https://github.com/agenteph) <br />
+Estudantes: [Vinicius Silva Rodrigues França](https://github.com/vinicius4006) e [Pedro Fernandes Bahury](https://github.com/pfbahury)
 
 ## Equipamentos usados:
 * Notebook CCE Ultra Thin U25 - Placa de Rede 100 Mpbs (Cliente)
