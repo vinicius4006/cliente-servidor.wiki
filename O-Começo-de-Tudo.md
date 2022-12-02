@@ -44,6 +44,8 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 
 > Pronto, seu servidor está devidamente configurado, vamos para a próxima etapa, instalar o lado do cliente!
 
+![Isso aí](https://www.criarmeme.com.br/meme/meme-15647-e-isso-ai-nos-somos-demais.jpg)
+
 
 
 
