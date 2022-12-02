@@ -22,5 +22,5 @@ _Caso tenha dado um erro parecido com isso:_
 
 > Coloque a seguinte linha no arquivo como está abaixo `/intranet*(rw,sync,no_subtree_check,no_root_squash)` :
 
-![rw](https://user-images.githubusercontent.com/28130158/205203441-69c75c19-bfa7-46f6-ba29-dff4bf911be4.jpeg)
+![rw](https://user-images.githubusercontent.com/28130158/205203548-951809b2-2c9e-46e2-bf87-fc4e113ce7ad.jpeg)
 
