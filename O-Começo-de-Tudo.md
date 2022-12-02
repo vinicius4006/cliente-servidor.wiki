@@ -46,6 +46,8 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 
 ![Isso aí](https://www.criarmeme.com.br/meme/meme-15647-e-isso-ai-nos-somos-demais.jpg)
 
+# Configurações iniciais - Cliente
+
 
 
 
