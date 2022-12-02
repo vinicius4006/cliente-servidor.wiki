@@ -11,7 +11,8 @@ _Caso tenha dado um erro parecido com isso:_
 
 > [Possível solução](https://linuxavante.com/corrigir-o-nome-de-usuario-nao-esta-no-arquivo-sudoers-este-incidente-sera-relatado-no-debian)
 
-
+***
+## Criando pastas e configurando arquivos
 > Depois de ter instalado corretamente, vamos criar uma pasta para compartilhar: `sudo mkdir /intranet` .
 
 ![mkdir](https://user-images.githubusercontent.com/28130158/205202606-8e0919a8-fb87-4413-a0e6-6de7cc66014d.jpeg)
@@ -23,4 +24,27 @@ _Caso tenha dado um erro parecido com isso:_
 > Coloque a seguinte linha no arquivo como está abaixo `/intranet*(rw,sync,no_subtree_check,no_root_squash)` :
 
 ![rw](https://user-images.githubusercontent.com/28130158/205203548-951809b2-2c9e-46e2-bf87-fc4e113ce7ad.jpeg)
+
+***
+
+## Configurando Permissões
+> Digite `sudo nano /etc/hosts.deny` e coloque no arquivo as linhas que estão na imagem abaixo:
+
+![hosts.deny](https://user-images.githubusercontent.com/28130158/205205888-d3dac632-3c8b-437e-a3b9-6aa6fddb3089.jpeg)
+
+> Depois de colocar, `CRTL + X`, `S`, `ENTER`
+
+> Faça a mesma coisa com `sudo nano /etc/hosts.allow`:
+
+_Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com sua rede._
+
+![hosts.allow](https://user-images.githubusercontent.com/28130158/205206124-934742cd-ec86-422b-b753-3c625c828c6b.jpeg)
+
+> Agora renicie o servidor `sudo /etc/init.d/nfs-kernel-server restart`
+
+
+
+
+
+
 
