@@ -40,7 +40,9 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 
 ![hosts.allow](https://user-images.githubusercontent.com/28130158/205206124-934742cd-ec86-422b-b753-3c625c828c6b.jpeg)
 
-> Agora renicie o servidor `sudo /etc/init.d/nfs-kernel-server restart`
+> Agora renicie o servidor `sudo /etc/init.d/nfs-kernel-server restart` .
+
+> Pronto, seu servidor está devidamente configurado, vamos para a próxima etapa, instalar o lado do cliente!
 
 
 
