@@ -20,3 +20,7 @@ _Caso tenha dado um erro parecido com isso:_
 
 ![exports](https://user-images.githubusercontent.com/28130158/205202937-054a1ef1-05e1-443d-ba5b-bca65b7c587d.jpeg)
 
+> Coloque a seguinte linha no arquivo como está abaixo `/intranet*(rw,sync,no_subtree_check,no_root_squash)` :
+
+![rw](https://user-images.githubusercontent.com/28130158/205203441-69c75c19-bfa7-46f6-ba29-dff4bf911be4.jpeg)
+
