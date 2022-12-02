@@ -13,3 +13,7 @@ Estudantes: [Vinicius Silva Rodrigues França](https://github.com/vinicius4006) 
 
 ## Sistema Operacional
 * Ubuntu - Distribuição Linux
+
+## Introdução
+Sistema NFS é um sistema para compartilhamento de arquivos entre máquina de uma mesma rede. O NFS é útil para compartilhar <br />
+diretórios de arquivos de entre múltiplos usuários entre outras características.
