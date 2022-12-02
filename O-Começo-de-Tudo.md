@@ -7,8 +7,11 @@ Tudo o que você precisa saber para transformar uma máquina em servidor e a out
 ### Faremos a divisão de quem será o servidor e o cliente
 
 <div style="width: 100%; display:flex; align-items: center; justify-content: space-between;">
-<div style="display: flex; flex-direction: column; align-items: center; justify-content: center;"> 
+
 <span> Notebook IdeaPad Gaming 3 - Servidor <span />
 <img src="https://user-images.githubusercontent.com/28130158/205184154-1eb9bb43-5898-4d36-9bdc-2d32b0a894c5.jpeg" width="240" height="320" />
-<div />
+<span> Notebook IdeaPad Gaming 3 - Servidor <span />
+<img src="https://user-images.githubusercontent.com/28130158/205184154-1eb9bb43-5898-4d36-9bdc-2d32b0a894c5.jpeg" width="240" height="320" />
+<span> Notebook IdeaPad Gaming 3 - Servidor <span />
+<img src="https://user-images.githubusercontent.com/28130158/205184154-1eb9bb43-5898-4d36-9bdc-2d32b0a894c5.jpeg" width="240" height="320" />
 <div />
