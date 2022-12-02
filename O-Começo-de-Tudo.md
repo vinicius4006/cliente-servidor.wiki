@@ -7,6 +7,4 @@ Tudo o que você precisa saber para transformar uma máquina em servidor e a out
 ### Faremos a divisão de quem será o servidor e o cliente
 
 Notebook IdeaPad Gaming 3 - Servidor
-
-![Servidor](https://user-images.githubusercontent.com/28130158/205184154-1eb9bb43-5898-4d36-9bdc-2d32b0a894c5.jpeg)
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)
+<img src="https://user-images.githubusercontent.com/28130158/205184154-1eb9bb43-5898-4d36-9bdc-2d32b0a894c5.jpeg" width="200" height="400" />
