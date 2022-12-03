@@ -57,9 +57,22 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 
 ![fstab vazio](https://user-images.githubusercontent.com/28130158/205412685-e3f46eff-6c98-4693-90cf-c330f5158577.png)
 
-E digite no arquivo `ip-servidor:/intranet /media/intranet nfs rw 0 0`
+E digite no arquivo `ip-servidor:/intranet /media/intranet nfs rw 0 0` como mostrado abaixo: 
 
-_Lembre-se de verificar o IP do servidor que nesse caso é outro computador, para saber qual é digite `ip a` no terminal da máquina_
+Para salvar `CRTL + X`, `S`, `ENTER`
+
+_Lembre-se de verificar o IP do servidor que nesse caso é outro computador, para saber qual é digite `ip a` no terminal da máquina!_
+
+![fstab-comando](https://user-images.githubusercontent.com/28130158/205412995-f6b1da78-7c1c-466c-8c80-b922d9113a04.png)
+
+> Agora só montar o diretório `sudo mount ip-servidor:/intranet /media/intranet`
+
+![commands](https://user-images.githubusercontent.com/28130158/205413284-7fb89cd7-6727-4e73-b77f-0ce456dacc1b.png)
+
+> Cliente configurado, agora vamos para os testes!
+
+![sucess](https://i.imgur.com/4q4AaBu.jpg)
+
 
 
 
