@@ -10,7 +10,8 @@
 
 ## Demonstações de Transferência
 
-> Para saber mais detalhes da transferência de arquivos digite no terminal `sudo time rsync -avh --info=progress2 --stats pastaorigem pastadestino`
+> Para saber mais detalhes da transferência de arquivos digite no terminal 
+`sudo time rsync -avh --info=progress2 --stats pastaorigem pastadestino`
 
 _Você verá em tempo real a cópia do seu arquivo!_
 
