@@ -13,7 +13,8 @@ _Caso tenha dado um erro parecido com isso:_
 
 ***
 ## Criando pastas e configurando arquivos
-> Depois de ter instalado corretamente, vamos criar uma pasta para compartilhar: `sudo mkdir /intranet` .
+> Depois de ter instalado corretamente, vamos criar uma pasta para compartilhar: 
+`sudo mkdir /intranet` .
 
 ![mkdir](https://user-images.githubusercontent.com/28130158/205202606-8e0919a8-fb87-4413-a0e6-6de7cc66014d.jpeg)
 
@@ -55,6 +56,10 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 > Abrir o arquivo `sudo nano /etc/fstab`
 
 ![fstab vazio](https://user-images.githubusercontent.com/28130158/205412685-e3f46eff-6c98-4693-90cf-c330f5158577.png)
+
+E digite no arquivo `ip-servidor:/intranet /media/intranet nfs rw 0 0`
+
+_Lembre-se de verificar o IP do servidor que nesse caso é outro computador, para saber qual é digite `ip a` no terminal da máquina_
 
 
 
