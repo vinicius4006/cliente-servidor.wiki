@@ -49,7 +49,11 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 
 # Configurações iniciais - Cliente
 
+## Instalação do cliente
+
 > Depois de escolher um computador que será o cliente, digite o seguinte comando no terminal `sudo apt-get install nfs-common`.
+
+## Criação de pastas e edição de arquivos
 
 > Vamos criar a pasta para o acesso `sudo mkdir /media/intranet`
 
@@ -64,6 +68,8 @@ Para salvar `CRTL + X`, `S`, `ENTER`
 _Lembre-se de verificar o IP do servidor que nesse caso é outro computador, para saber qual é digite `ip a` no terminal da máquina!_
 
 ![fstab-comando](https://user-images.githubusercontent.com/28130158/205412995-f6b1da78-7c1c-466c-8c80-b922d9113a04.png)
+
+## Montando diretório
 
 > Agora só montar o diretório `sudo mount ip-servidor:/intranet /media/intranet`
 
