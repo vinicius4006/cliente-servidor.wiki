@@ -48,6 +48,15 @@ _Lembre-se que o I.P abaixo é um exemplo, você coloca seu I.P de acordo com su
 
 # Configurações iniciais - Cliente
 
+> Depois de escolher um computador que será o cliente, digite o seguinte comando no terminal `sudo apt-get install nfs-common`.
+
+> Vamos criar a pasta para o acesso `sudo mkdir /media/intranet`
+
+> Abrir o arquivo `sudo nano /etc/fstab`
+
+![fstab vazio](https://user-images.githubusercontent.com/28130158/205412685-e3f46eff-6c98-4693-90cf-c330f5158577.png)
+
+
 
 
 
